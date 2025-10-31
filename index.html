@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etect Store</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- Tambahan CSS agar bisa discroll dan halaman memanjang --- */
+    body {
+      overflow-y: auto;
+      scroll-behavior: smooth;
+      background-color: #ffffff;
+    }
+
+    /* Rating */
+    .rating {
+      font-size: 18px;
+      color: #ffc107;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rating-value {
+      font-size: 16px;
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* Tambahan Section: Tentang Kami */
+    .about {
+      background-color: #fff;
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 32px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    /* Tambahan Section: Kontak */
+    .contact {
+      background-color: #f9f9f9;
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 32px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .contact-form button {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logoo.png" alt="Logo Etect Store" class="logo-img" style="width:40px; height:40px; margin-right:8px;">
+      <span>Etect Store</span>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="cart">🛒</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="beranda">
+    <div class="hero-text">
+      <h1>Nikmati pengalaman belanja mudah dan lengkap untuk semua kebutuhan teknologi Anda.</h1>
+      <p>Temukan produk komputer terbaik dengan harga terjangkau hanya di Etect Store!!</p>
+      <a href="#produk" class="btn">Belanja Sekarang</a>
+    </div>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products" id="produk">
+    <h2>Produk Unggulan</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/c3/32/a8/c332a8afe47b5df5c8242d4ab394b5d9.jpg" alt="Produk 1">
+        <h3>Keyboard Mechanical RGB</h3>
+        <div class="rating">⭐⭐⭐⭐⭐ <span class="rating-value">5.0</span></div>
+        <p class="desc">Keyboard dengan pencahayaan RGB dan switch tactile untuk pengalaman mengetik lebih nyaman.</p>
+        <p class="price">Rp 150.000</p>
+        <button>Tambah ke Keranjang</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.pinimg.com/1200x/83/96/fe/8396fed96644cdb8cfac7713006218af.jpg" alt="Produk 2">
+        <h3>Mouse Gaming Pro</h3>
+        <div class="rating">⭐⭐⭐⭐☆ <span class="rating-value">4.5</span></div>
+        <p class="desc">Mouse ergonomis dengan sensitivitas tinggi, cocok untuk gamer dan desainer profesional.</p>
+        <p class="price">Rp 250.000</p>
+        <button>Tambah ke Keranjang</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.pinimg.com/1200x/08/07/8e/08078e0c2ce46f945bf8208149c37a00.jpg" alt="Produk 3">
+        <h3>Headset Bass HD</h3>
+        <div class="rating">⭐⭐⭐⭐⭐ <span class="rating-value">5.0</span></div>
+        <p class="desc">Headset dengan kualitas suara bass mendalam dan mikrofon jernih untuk komunikasi optimal.</p>
+        <p class="price">Rp 99.000</p>
+        <button>Tambah ke Keranjang</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.pinimg.com/1200x/0f/3b/f9/0f3bf9a3aae97cdff55994fdb5541349.jpg" alt="Produk 4">
+        <h3>Cooling Pad Laptop</h3>
+        <div class="rating">⭐⭐⭐⭐☆ <span class="rating-value">4.3</span></div>
+        <p class="desc">Cooling pad dengan kipas besar dan desain ramping menjaga suhu laptop tetap stabil.</p>
+        <p class="price">Rp 179.000</p>
+        <button>Tambah ke Keranjang</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section class="about" id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+      <strong>Etect Store</strong> adalah toko online yang menyediakan berbagai perlengkapan teknologi seperti 
+      keyboard, mouse, headset, dan aksesoris komputer lainnya. Kami berdedikasi memberikan produk berkualitas tinggi 
+      dengan harga terjangkau untuk memenuhi kebutuhan digital Anda.  
+      Dengan layanan pelanggan yang ramah dan pengiriman cepat, kami berkomitmen menjadi partner terbaik dalam setiap aktivitas teknologi Anda.
+    </p>
+  </section>
+
+  <!-- Kontak -->
+  <section class="contact" id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Jika Anda memiliki pertanyaan atau ingin bekerja sama, silakan kirim pesan melalui formulir berikut:</p>
+    <form class="contact-form">
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email Anda" required>
+      <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Etect Store. Semua Hak Dilindungi.</p>
+  </footer>
+
+</body>
+</html>
